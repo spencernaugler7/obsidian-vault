@@ -3,6 +3,7 @@
 - Hereditary
 - The Truman Show
 - Eyes Wide Shut
+- And Starring Pancho Villa As Himself
 
 ## Watching
 
@@ -11,6 +12,7 @@
 - The wire
 - Dark
 - The Fountain
+
 ## Watched
 
 - Oculus
@@ -23,3 +25,4 @@
 - Narcos
 - Mr Robot
 - A Cabin In The Woods
+- Tenet

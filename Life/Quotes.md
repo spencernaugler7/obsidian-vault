@@ -18,3 +18,6 @@
 
 > I have come to suspect that to most people thinking is painful. Some of us are addicted to thinking. Some of us find it a necessity. Johnny enjoyed it. I even have the suspicion that he enjoyed almost nothing else.
 > -- Edward Teller, eulogizing John von Neumann
+
+
+https://kagi.com/smallweb/?url=https%3A%2F%2Fwww.rybar.me%2F2026%2F10%2F31%2Fjust-do-it%2F
