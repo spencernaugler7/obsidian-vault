@@ -37,3 +37,12 @@ Hazel (why is she named that?)
 - she get's sick easily.
 
 going to malta soon
+
+___
+
+## Medina stuff
+
+- Slightly Allergic to liquid food coloring
+- Mom is alergic to deathly kiwi's
+- She had to be responsible early and cover for her mom
+	- 
