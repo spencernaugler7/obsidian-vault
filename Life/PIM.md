@@ -45,4 +45,4 @@ ___
 - Slightly Allergic to liquid food coloring
 - Mom is alergic to deathly kiwi's
 - She had to be responsible early and cover for her mom
-	- 
+- She occasionally get's nightmares from childhood trauma
