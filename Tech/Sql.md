@@ -187,3 +187,7 @@ DECLARE @Tbl_CallInUser as table
 	UserName nvarchar(256)
 )
 ```
+
+
+## Heirarchial queries.
+
