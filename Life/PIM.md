@@ -43,6 +43,15 @@ ___
 ## Medina stuff
 
 - Slightly Allergic to liquid food coloring
-- Mom is alergic to deathly kiwi's
+	- she could be allergic to cheese
+	- almost threw up while eating fatty steak
+- Food stuff
+	- She hates lasagna.
+	- She hates ground beef.
+	- She hates fatty meat.
+- Mom is allergic to deathly kiwi's
 - She had to be responsible early and cover for her mom
 - She occasionally get's nightmares from childhood trauma
+- Broke up with 3 year boyfriend because he was Muslim and he was restricting her form partying etc.
+	- He wanted her to convert.
+- Birthday July 3rd.
