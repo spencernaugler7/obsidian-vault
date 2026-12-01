@@ -188,6 +188,77 @@ DECLARE @Tbl_CallInUser as table
 )
 ```
 
+## Hierarchical queries.
 
-## Heirarchial queries.
+```sql
+WITH cte_name ( column_name [ ,...n ] )
+AS
+(
+    CTE_query_definition -- Anchor member is defined.
+    UNION ALL
+    CTE_query_definition -- Recursive member is defined referencing cte_name.
+)
 
+-- Statement using the CTE
+SELECT *
+FROM cte_name
+```
+
+- Split the CTE expression into `anchor` and `recursive` members.
+- Run the `anchor` members creating the first invocation or base result set (`T0`).
+- Run the `recursive` members with `Ti` as an input and `Ti + 1` as an output.
+- Repeat step 3 until an empty set is returned.
+- Return the result set. This is a `UNION ALL` of `T0` to `Tn`.
+
+##### Sample query
+
+```sql
+CREATE TABLE dbo.MyEmployees
+(
+    EmployeeID SMALLINT NOT NULL,
+    FirstName NVARCHAR (30) NOT NULL,
+    LastName NVARCHAR (40) NOT NULL,
+    Title NVARCHAR (50) NOT NULL,
+    DeptID SMALLINT NOT NULL,
+    ManagerID INT NULL,
+    CONSTRAINT PK_EmployeeID PRIMARY KEY CLUSTERED (EmployeeID ASC)
+);
+
+INSERT INTO dbo.MyEmployees
+VALUES
+    (1, N'Ken', N'Sánchez', N'Chief Executive Officer', 16, NULL),
+    (273, N'Brian', N'Welcker', N'Vice President of Sales', 3, 1),
+    (274, N'Stephen', N'Jiang', N'North American Sales Manager', 3, 273),
+    (275, N'Michael', N'Blythe', N'Sales Representative', 3, 274),
+    (276, N'Linda', N'Mitchell', N'Sales Representative', 3, 274),
+    (285, N'Syed', N'Abbas', N'Pacific Sales Manager', 3, 273),
+    (286, N'Lynn', N'Tsoflias', N'Sales Representative', 3, 285),
+    (16, N'David', N'Bradley', N'Marketing Manager', 4, 273),
+    (23, N'Mary', N'Gibson', N'Marketing Specialist', 4, 16);
+
+
+WITH DirectReports (ManagerID, EmployeeID, Title, Level)
+AS 
+(
+	SELECT e.ManagerID,
+	           e.EmployeeID,
+	           e.Title,
+	           0 AS Level
+	FROM dbo.MyEmployees AS e
+	WHERE ManagerID IS NULL
+	UNION ALL
+	-- Recursive member definition
+	SELECT e.ManagerID,
+	       e.EmployeeID,
+	       e.Title,
+	       Level + 1
+	FROM dbo.MyEmployees AS e
+	     INNER JOIN DirectReports AS d
+	         ON e.ManagerID = d.EmployeeID
+)
+SELECT ManagerID,
+       EmployeeID,
+       Title,
+       Level
+FROM DirectReports
+```
