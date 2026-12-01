@@ -42,7 +42,8 @@ Basically, you need to implement two APIs: one for Routing History and one for t
 
 ## Notes
 
-There is very little difference between a route and a transfer. 
+1. There is very little difference between a route and a transfer. 
+2. request chain ends when the `ConfirmedId` does not exist in the primary id of the request table.
 
 ## Questions
 
