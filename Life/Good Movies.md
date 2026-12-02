@@ -6,7 +6,7 @@
 
 ## Watching
 
-- [Food Wars](https://anichan.to/anime/20923/food-wars/4)
+- [Food Wars](https://anichan.to/anime/20923/food-wars/6)
 - [Edgerunners Season 2](https://anichan.to/anime/195539/cyberpunk-edgerunners-2/3)
 - The wire
 - Dark
