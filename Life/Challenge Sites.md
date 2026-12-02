@@ -1,0 +1,4 @@
+- [Advent of Sysadmin](https://sadservers.com/advent)
+- [Advent of Code](https://adventofcode.com/)
+- [Over The Wire](https://overthewire.org/wargames/)
+- [Advent of Craft](https://www.adventofcraft.com/)

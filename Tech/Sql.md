@@ -254,7 +254,7 @@ AS
 	       Level + 1
 	FROM dbo.MyEmployees AS e
 	     INNER JOIN DirectReports AS d
-	         ON e.ManagerID = d.EmployeeID
+	         ON e.ManagerID = d.EmployeeID -- ensure this condition terminates at some point
 )
 SELECT ManagerID,
        EmployeeID,

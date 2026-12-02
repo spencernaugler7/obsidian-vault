@@ -7,3 +7,5 @@
 - Where can I find details about in interaction record?
     - Go to database.
 - What is the purpose of the "{tablename}Y" tables: CodeListY, LanguageY
+- What version of sql server are we using?
+	- 2016 if I remember correctly, but WEYI is lower.
