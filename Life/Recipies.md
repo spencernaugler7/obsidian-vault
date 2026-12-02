@@ -1,2 +1,2 @@
-Serbian Meat Burek.
+Serbian Beef Burek.
 Serbian Gulash
