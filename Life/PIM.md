@@ -50,6 +50,11 @@ ___
 	- She hates ground beef.
 	- She hates fatty meat.
 - Mom is allergic to deathly kiwi's
+- Sensitive areas
+	- She is sensitive in her ribs, 
+	- bottom of her earlobes, 
+	- the back of her neck
+	- collerbones (not where they touch)
 - She had to be responsible early and cover for her mom
 - She occasionally get's nightmares from childhood trauma
 - Broke up with 3 year boyfriend because he was Muslim and he was restricting her form partying etc.
