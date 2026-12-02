@@ -6,13 +6,14 @@
 
 ## Watching
 
-- [kakegurui](https://anichan.to/anime/98314/kakegurui/8)
-- [edgerunners season 2](https://anichan.to/anime/195539/cyberpunk-edgerunners-2/3)
+- [Food Wars](https://anichan.to/anime/20923/food-wars/4)
+- [Edgerunners Season 2](https://anichan.to/anime/195539/cyberpunk-edgerunners-2/3)
 - The wire
 - Dark
 - The Fountain
 ## Watched
 
+- [kakegurui](https://anichan.to/anime/98314/kakegurui/8)
 - Oculus
 - Knives Out
 - Blazzing Saddles
