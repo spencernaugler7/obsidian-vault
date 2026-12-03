@@ -262,3 +262,15 @@ SELECT ManagerID,
        Level
 FROM DirectReports
 ```
+
+## Access Next row and Previous rows in results
+
+`lag` and `lead` allow you to look behind/foreword in results set.
+both require an `over` clause
+
+```sql
+SELECT LAG(word) OVER (ORDER BY ID) AS PreviousWord,
+	word,
+	LEAD(word) OVER ( ORDER BY ID ) AS NextWord
+FROM words;
+```
