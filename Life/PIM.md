@@ -42,6 +42,9 @@ ___
 
 ## Medina stuff
 
+- nepenthe = drug that makes you forget bad memories
+- eunoia = beautiful thought
+- Medina = Holy city
 - Slightly Allergic to liquid food coloring
 	- she could be allergic to cheese
 	- almost threw up while eating fatty steak
