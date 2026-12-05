@@ -63,3 +63,5 @@ ___
 - Broke up with 3 year boyfriend because he was Muslim and he was restricting her form partying etc.
 	- He wanted her to convert.
 - Birthday July 3rd.
+- Real Dad recently died, but she didn't know him.
+	- trying to find him via her birth certificate.
