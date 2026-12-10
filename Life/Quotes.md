@@ -19,5 +19,5 @@
 > I have come to suspect that to most people thinking is painful. Some of us are addicted to thinking. Some of us find it a necessity. Johnny enjoyed it. I even have the suspicion that he enjoyed almost nothing else.
 > -- Edward Teller, eulogizing John von Neumann
 
-
-https://kagi.com/smallweb/?url=https%3A%2F%2Fwww.rybar.me%2F2026%2F10%2F31%2Fjust-do-it%2F
+> It is the capacity for maintenance which is the best test for the vigor and stamina of a society. Any society can be galvanized for a while to build something, but the will and the skill to keep things in good repair day in, day out are fairly rare. I read somewhere that in ancient Rome a man was disqualified as a candidate for office because his garden showed neglect.
+> - Eric Hoffer, the longshoreman philosopher
