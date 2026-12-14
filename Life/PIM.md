@@ -10,8 +10,8 @@ ___
 
 ## Medina stuff
 
-- nepenthe = drug that makes you forget bad memories
-- eunoia = beautiful thought
+- Nepenthe = drug that makes you forget bad memories
+- Eunoia = beautiful thought
 - Medina = Holy city
 - Slightly Allergic to liquid food coloring
 	- she could be allergic to cheese
@@ -25,8 +25,8 @@ ___
 	- She is sensitive in her ribs, 
 	- bottom of her earlobes, 
 	- the back of her neck
-	- collerbones (not where they touch)
-- She had to be responsible early and cover for her mom
+	- collarbones (not where they touch)
+- She had to be responsible early and cover for her momD
 - She occasionally get's nightmares from childhood trauma
 - Broke up with 3 year boyfriend because he was Muslim and he was restricting her form partying etc.
 	- He wanted her to convert.
@@ -37,3 +37,8 @@ ___
 - Her dog died
 - Real Dad recently died, but she didn't know him.
 	- trying to find him via her birth certificate.
+	- His name is Phillip, 
+- Other bands
+	-  Kent (all-time favorite) 
+	- Tiger Queen.
+	- Nektar
