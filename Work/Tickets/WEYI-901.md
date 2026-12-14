@@ -15,23 +15,23 @@ Table related for routing:
 `RequestProvider`
 
 Table related for transfer:
-`RequestTransfer` (Video and Anymeeting), `RequestRerouteRequest` (OPI and Video)
+`RequestTransfer` (Video and Anymeeting), `RequestRerouteRequest` (OPI)
 
-Basically, you need to implement two APIs: one for Routing History and one for the Transfer Request Chain.
+`RequestRerouteRequest` is only use for failure.
 
 1. Routing History
 	The routing history should include the following fields:
-	- RequestId
-	- ProviderId
-	- ProviderName
-	- ProviderEmail
-	- ProviderCompanyName
-	- RequestSentTime
-	- AcceptedTime
-	- ConfirmedTime
-	- ParentRequestId 
-	- ChildRequestId
-	- TransferTime
+	- `RequestId`
+	- `ProviderId`
+	- `ProviderName`
+	- `ProviderEmail`
+	- `ProviderCompanyName`
+	- `RequestSentTime`
+	- `AcceptedTime`
+	- `ConfirmedTime`
+	- `ParentRequestId` 
+	- `ChildRequestId`
+	- `TransferTime`
 
 2. Transfer Request Chain
 	This API should return the complete transfer history for a request.
@@ -44,6 +44,22 @@ Basically, you need to implement two APIs: one for Routing History and one for t
 
 1. There is very little difference between a route and a transfer. 
 2. request chain ends when the `ConfirmedId` does not exist in the primary id of the request table.
+
+Transaction analysis api has the main transaction types noted in `sfn_RequestTypeGet`
+type listing:
+- `AnyMeeting`
+
+- `WebVideo`
+- `IOSVideo`
+- `AndroidVideo`
+
+- `OPICallIn`
+- `IOSAudio`
+- `WebAudio`
+- `AndroidAudio`
+
+`RequestRerouteRequest` Notes
+- if `CallIn` column is `false` use `RequestId` and `OriginalRequestId`. If `true` use `OriginalVOSPhoneRequestId` and `VOSPhoneRequestId`
 
 ## Questions
 
