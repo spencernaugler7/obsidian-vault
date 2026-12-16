@@ -35,10 +35,13 @@ ___
 	- she is the oldest
 - Is it better to speak or to die
 - Her dog died
+- Used to be a compulsive liar
+- Can't feel cold on the bottom of her feet. When she was young she was stubborn and froze them in the cold.
 - Real Dad recently died, but she didn't know him.
 	- trying to find him via her birth certificate.
 	- His name is Phillip, 
 - Name day: Lucia
+- Favorite color is green
 - Other bands
 	-  Kent (all-time favorite) 
 	- Tiger Queen.
