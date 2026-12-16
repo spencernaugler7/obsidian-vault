@@ -2,6 +2,7 @@
 - **OPI** = Over the phone interpretation.
 - **VRI** = Video Remote Interpretation 
 - **IVR** = Interactive Voice Response.
+	- automated phone system that greets callers, plays menus or prompts, and lets them respond using a keypad or their voice to get info or route their call.
 - **IR** = Interaction Record
     - Unique value registered in salesforce for every call made from a client to a agent. 
     - IR captures details from the moment an agent answers until the call concludes
