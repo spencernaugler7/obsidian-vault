@@ -38,6 +38,7 @@ ___
 - Real Dad recently died, but she didn't know him.
 	- trying to find him via her birth certificate.
 	- His name is Phillip, 
+- Name day: Lucia
 - Other bands
 	-  Kent (all-time favorite) 
 	- Tiger Queen.
