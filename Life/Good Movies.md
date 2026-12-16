@@ -10,6 +10,7 @@
 - [Food Wars](https://anichan.to/anime/20923/food-wars/8)
 - [Edgerunners Season 2](https://anichan.to/anime/195539/cyberpunk-edgerunners-2/3)
 - [student council has it's holes](https://anichan.to/anime/191656/even-the-student-council-has-its-holes/10)
+- [firefly wedding](https://anichan.to/anime/205909/firefly-wedding/4)
 - The wire
 - Dark
 - The Fountain

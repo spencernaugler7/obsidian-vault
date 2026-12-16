@@ -20,13 +20,15 @@ ___
 	- She hates lasagna.
 	- She hates ground beef.
 	- She hates fatty meat.
+	- She hates Tofu
+	- She hates raw fish
 - Mom is allergic to deathly kiwi's
 - Sensitive areas
 	- She is sensitive in her ribs, 
 	- bottom of her earlobes, 
 	- the back of her neck
 	- collarbones (not where they touch)
-- She had to be responsible early and cover for her momD
+- She had to be responsible early and cover for her mom.
 - She occasionally get's nightmares from childhood trauma
 - Broke up with 3 year boyfriend because he was Muslim and he was restricting her form partying etc.
 	- He wanted her to convert.
@@ -35,6 +37,13 @@ ___
 	- she is the oldest
 - Is it better to speak or to die
 - Her dog died
+- She loved playing with barbie dolls.
+- Moved around a lot as a kid.
+- She only reads, watches movies and shows that are sad or angsty.
+- She likes to cry
+- Her biggest fear is hurting the people she loves the most and they then are disgusted with who she is.
+- She hasn't seen her brother in 6 years
+- 
 - Used to be a compulsive liar
 - Can't feel cold on the bottom of her feet. When she was young she was stubborn and froze them in the cold.
 - Real Dad recently died, but she didn't know him.
