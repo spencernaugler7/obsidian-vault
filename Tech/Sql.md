@@ -281,3 +281,16 @@ SELECT LAG(word) OVER (ORDER BY ID) AS PreviousWord,
 	LEAD(word) OVER ( ORDER BY ID ) AS NextWord
 FROM words;
 ```
+
+## IF statements
+
+```sql
+IF @quantity > 0
+BEGIN
+    PRINT 'In stock';
+END
+ELSE
+BEGIN
+    PRINT 'Out of stock';
+END;
+```
