@@ -180,12 +180,19 @@ select @MyOutputParameter
 ## Declare temporary Tables
 
 ```sql
-DECLARE @Tbl_CallInUser as table
+DECLARE @Items TABLE 
+( 
+	Id INT NOT NULL, 
+	NameValue NVARCHAR(100)
+);
+
+-- or
+
+CREATE TABLE #TempItems 
 (
-	RequestId int,
-	ClientUserId int,
-	UserName nvarchar(256)
-)
+	Id INT NOT NULL, 
+	NameValue NVARCHAR(100)
+);
 ```
 
 ## Hierarchical queries.
