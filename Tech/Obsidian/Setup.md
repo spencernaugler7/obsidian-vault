@@ -9,5 +9,7 @@
 ## Maybe use these plugins?
 - [execute code](obsidian://show-plugin?id=execute-code)
 
-## Enable cli
-Settings -> General -> command line interface.
+## Additional steps
+- Enable cli
+	- Settings -> General -> command line interface.
+- Turn off readable line lengths in settings
