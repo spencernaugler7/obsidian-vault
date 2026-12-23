@@ -23,6 +23,9 @@ ___
 	- She hates Tofu
 	- She hates raw fish
 - Mom is allergic to deathly kiwi's
+- Her favorite position
+	- riding cowgirl but me fucking from the bottom.
+	- doggy
 - Sensitive areas
 	- She is sensitive in her ribs, 
 	- bottom of her earlobes, 
