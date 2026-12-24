@@ -8,6 +8,8 @@
 
 ## Maybe use these plugins?
 - [execute code](obsidian://show-plugin?id=execute-code)
+- [spaced reppetition](obsidian://show-plugin?id=obsidian-spaced-repetition)
+- [markwhen](obsidian://show-plugin?id=markwhen)
 
 ## Additional steps
 - Enable cli
